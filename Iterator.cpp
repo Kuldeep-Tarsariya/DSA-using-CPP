@@ -1,0 +1,21 @@
+#include<iostream>
+#include<vector>
+using namespace std;
+
+int main(){
+    vector<int> vec = {1,2,3,4,5};
+
+    //forward
+    cout<<"Forward : ";
+    vector<int> :: iterator it;
+    for(it=vec.begin() ; it!=vec.end() ; it++){
+        cout<<*(it)<<" ";
+    }
+    cout<<endl;
+
+    //backward
+    cout<<"Backward :";
+    for(auto it=vec.rbegin() ; it!=vec.rend() ; it++){
+        cout<<*(it)<<" ";
+    }
+}

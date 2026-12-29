@@ -2,18 +2,17 @@
 using namespace std;
 
 int main(){
-    int arr[3][3]={{1,2,3},{4,5,6},{7,8,9}};
-    int key;
-    cout<<"Enter the key which you required from matrix : ";
-    cin>>key;
-    int flag=1;
-    for(int i=0 ; i<3 ; i++){
-        for(int j=0 ; j<3 ; j++){
-            if(arr[i][j] == key)   flag=0;
-            else flag=1;
+    int arr[5]={1,2,3,4,5};
+    int size = sizeof(arr)/4;
+    int target;
+    cout<<"Enter your target to search : ";
+    cin>>target;
+
+    for(int i=0 ; i<size ; i++){
+        if(arr[i] == target){
+                cout<<"Your targeted element is in the array.";
+                return 0;
         }
     }
-    if(flag==0)   cout<<"The key is exist in matrix.";
-    else   cout<<"key is Not exist in matrix.";
-
+    cout<<"Your targeted element is not in the array.";
 }
